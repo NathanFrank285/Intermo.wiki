@@ -1,1 +1,1 @@
-Database Schema
+![](https://github.com/NathanFrank285/venmo_clone/blob/master/approval_docs/Screen%20Shot%202021-05-04%20at%209.48.09%20AM.png)
