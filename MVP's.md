@@ -3,3 +3,6 @@
 
 # Create trade posts
 * Create posts so that users can convert at a price you post
+
+#Data Visualization
+* Use D3 charts to show finances
