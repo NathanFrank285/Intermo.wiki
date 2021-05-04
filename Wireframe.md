@@ -1,3 +1,5 @@
+Referencing: Paypal.com and Paxful.com for design concepts
+
 Homepage
 
 ![](https://i.imgur.com/uGOJ2uL.png)
