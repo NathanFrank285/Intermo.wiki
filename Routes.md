@@ -16,7 +16,7 @@
 # Back end routes
 
 ## /posts
-  * GET /posts/<direction>/<pair>
+  * GET /posts/<:direction>/<:pair>
     * return all of the posts that match a certain currency pair and direction
   * POST /posts/<pair>
     * create a new post for users to trade with
