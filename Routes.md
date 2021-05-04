@@ -7,7 +7,7 @@
 
 ## /search
   * GET /currencies
-    *  after user searches for a currency pair, will show the results that user can tehn select
+    *  user picks a currency they own and want to convert, will show the results that user can then select
 
 ## /quotes
   * GET /Quotes
