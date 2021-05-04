@@ -4,5 +4,8 @@
 # Create trade posts
 * Create posts so that users can convert at a price you post
 
-#Data Visualization
+# Data Visualization
 * Use D3 charts to show finances
+
+# Financial API Integration
+* integrate with a financial API to integrate real time exchange rates
