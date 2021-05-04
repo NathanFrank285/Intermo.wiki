@@ -4,7 +4,7 @@ Homepage
 
 Search specification
 
-![](https://i.imgur.com/q1NKL4d.png)
+![](https://i.imgur.com/3ZhbQxO.png)
 
 Search Results
 
