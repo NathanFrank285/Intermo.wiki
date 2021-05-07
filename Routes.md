@@ -9,8 +9,8 @@
   * GET /currencies
     *  user picks a currency they own and want to convert, will show the results that user can then select
 
-## /quotes
-  * GET /Quotes
+## /Posts
+  * GET /Posts
     * All of the available offers to exchange your currency
 
 # Back end routes
